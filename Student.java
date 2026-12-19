@@ -13,6 +13,6 @@ public class Student {
     public Student(String name, int age){
         this.name = name;
         this.age = age;
-        this.group = "SE-0000";
+        this.group = "SE-0010";
     }
 }
