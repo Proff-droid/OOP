@@ -1,7 +1,7 @@
 
-import assignment.Employee;
-import assignment.Student;
-import assignment.Human;
+import model.Employee;
+import model.Student;
+import model.Human;
 import java.util.Scanner;
  
 public class Main {

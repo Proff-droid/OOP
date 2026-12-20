@@ -1,4 +1,4 @@
-package assignment;
+package model;
 
 
 public class Human {
